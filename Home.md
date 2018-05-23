@@ -4,7 +4,7 @@ SHARC is our ab initio nonadiabatic molecular dynamics code SHARC (Surface Hoppi
 
 It is developed in the González group at the University of Vienna and its purpose is the investigation of excited-state dynamics.
 
-The method as well as the capabilities of the code are described in the recent open-access publication: S. Mai, P. Marquetand, L. González, Nonadiabatic dynamics: The SHARC approach, WIREs Comput. Mol. Sci., DOI: 10.1002/wcms.1370 (2018).
+The method as well as the capabilities of the code are described in the recent open-access publication: S. Mai, P. Marquetand, L. González, Nonadiabatic dynamics: The SHARC approach, [WIREs Comput. Mol. Sci., DOI: 10.1002/wcms.1370 (2018)](http://dx.doi.org/10.1002/wcms.1370).
 
 SHARC2.0
 
